@@ -161,3 +161,15 @@ endTimer()
 	self.time = originToTime(getTime() - self.time.origin);
 	self sr\huds\_speedrun::updateTime();
 }
+
+formatTime(time)
+{
+	sec = time.sec + "";
+	if (time.sec < 10)
+		sec = "0" + sec;
+
+	ms = time.ms + "";
+	while (ms.size < 3)
+		ms = "0" + ms;
+	return time.min + ":" + sec + "." + ms;
+}
