@@ -19,3 +19,10 @@ scalePlayerSpeed(speedScale)
 {
 	self setVelocity(self getVelocity() * (speedScale, speedScale, 1));
 }
+
+// Stock CoD4 has no float(), so a dvar parses the string.
+stringToFloat(value)
+{
+	setDvar("surf_float", value);
+	return getDvarFloat("surf_float");
+}

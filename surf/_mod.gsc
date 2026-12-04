@@ -68,7 +68,7 @@ booster()
 speedBoost()
 {
 	speedScale = strTok(self.target, " ");
-	speedScale = (float(speedScale[0]), float(speedScale[1]), float(speedScale[2]));
+	speedScale = (stringToFloat(speedScale[0]), stringToFloat(speedScale[1]), stringToFloat(speedScale[2]));
 
 	while (true)
 	{

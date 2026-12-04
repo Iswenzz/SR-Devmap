@@ -89,8 +89,6 @@ order()
 
 changeWay(way)
 {
-	self thread sr\libs\portal\_portal_gun::resetPortals();
-
 	self.sr_way = way;
 	self playLocalSound("change_way");
 	self iPrintLnBold(way);
